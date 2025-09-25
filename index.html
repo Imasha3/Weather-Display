@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Web App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🌍 Weather by Country</h1>
+
+  <button id="toggleMode"> Dark Mode</button>
+
+  <div class="container">
+    <label for="countrySelect">Select a Country:</label>
+    <select id="countrySelect">
+      <option value="">--Select--</option>
+      <option value="LK">🇱🇰 Sri Lanka</option>
+      <option value="US">🇺🇸 United States</option>
+      <option value="IN">🇮🇳 India</option>
+      <option value="JP">🇯🇵 Japan</option>
+      <option value="GB">🇬🇧 United Kingdom</option>
+    </select>
+
+    <button id="useLocation">📍 Use My Location</button>
+
+    <div id="weatherDisplay" class="weather-card"></div>
+    <div id="forecastDisplay" class="forecast-card"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
